@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Gelatin Jello-mold body with kicking leg inside 66dp safe zone -->
+    <path
+        android:fillColor="#8EE61E"
+        android:pathData="M34,34 C34,27 41,24 52,24 C63,24 69,27 70,34 L73,54 L84,48 C86,47 88,49 87,52 L75,62 L73,67 L60,68 L56,77 C55,80 51,80 50,77 L48,68 L35,68 C31,68 29,64 30,59 Z" />
+    <!-- Glossy lime highlight ridge -->
+    <path
+        android:fillColor="#C6FF6B"
+        android:pathData="M39,34 C40,29 44,27 49,27 C46,32 45,45 45,58 L39,58 Z" />
+    <!-- Grumpy eyes & scowl -->
+    <path
+        android:fillColor="#1A2C06"
+        android:pathData="M44,41 L51,43 L49,47 C46,47 44,45 44,41 Z M63,41 L56,43 L58,47 C61,47 63,45 63,41 Z M46,53 C49,50 57,50 61,53 L59,56 C56,54 50,54 48,56 Z" />
+</vector>

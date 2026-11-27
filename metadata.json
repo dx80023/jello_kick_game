@@ -1,0 +1,6 @@
+{
+  "name": "Jello Kick",
+  "description": "A physics-driven arcade game where a wobbly lime Jello character kicks random household objects out a living-room window for combo points.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

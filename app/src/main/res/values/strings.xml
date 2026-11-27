@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Jello Kick</string>
+    <string name="tagline">Kick household chaos out the window!</string>
+    <string name="mode_arcade_title">Arcade Rush</string>
+    <string name="mode_arcade_desc">60 seconds of rapid kicks, combo multipliers, and fever time bonuses.</string>
+    <string name="mode_endless_title">3-Strike Endless</string>
+    <string name="mode_endless_desc">No clock. Escalating gusts and heavy objects—three misses ends the run.</string>
+    <string name="nav_play">Play</string>
+    <string name="nav_history">Scores</string>
+    <string name="nav_catalog">Catalog</string>
+    <string name="btn_play_now">Kick Off</string>
+    <string name="btn_play_again">Play Again</string>
+    <string name="btn_back_lobby">Back to Lobby</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_quit_run">End Run</string>
+    <string name="btn_art_gallery">Original Art</string>
+    <string name="cd_jello_art">Original Jello character artwork</string>
+    <string name="cd_pause_game">Pause game</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="empty_history_title">No Kicks Recorded Yet</string>
+    <string name="empty_history_subtitle">Launch an Arcade Rush or Endless round to set your first window-yeeting record.</string>
+    <string name="hint_swipe_to_kick">Swipe toward the window to kick!</string>
+</resources>
