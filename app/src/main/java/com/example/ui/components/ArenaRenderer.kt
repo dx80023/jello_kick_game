@@ -411,14 +411,21 @@ private fun DrawScope.drawJelloCharacter(
 
     val leanDeg = anim.leanRad * (180f / PI.toFloat())
     rotate(degrees = leanDeg, pivot = Offset(cx, bottomY)) {
-        // Back left arm balancing
-        val armSwing = sin(anim.wobblePhase) * 6f - anim.kickProgress * 22f
-        rotate(degrees = armSwing, pivot = Offset(cx - jelloW * 0.44f, bodyCenterY)) {
+        // 1. Left arm (back balance arm with gelatin hand)
+        val leftShoulderX = cx - jelloW * 0.42f
+        val leftShoulderY = bodyCenterY - jelloH * 0.02f
+        val leftArmSwing = -22f + sin(anim.wobblePhase) * 6f - anim.kickProgress * 24f
+        rotate(degrees = leftArmSwing, pivot = Offset(leftShoulderX, leftShoulderY)) {
             drawRoundRect(
-                color = Color(0xFF83DC1A).copy(alpha = 0.88f),
-                topLeft = Offset(cx - jelloW * 0.74f, bodyCenterY - jelloH * 0.05f),
-                size = Size(jelloW * 0.36f, jelloH * 0.14f),
+                color = Color(0xFF7FD918).copy(alpha = 0.90f),
+                topLeft = Offset(leftShoulderX - jelloW * 0.36f, leftShoulderY - jelloH * 0.06f),
+                size = Size(jelloW * 0.40f, jelloH * 0.13f),
                 cornerRadius = CornerRadius(16f),
+            )
+            drawCircle(
+                color = Color(0xFF98EB2C).copy(alpha = 0.92f),
+                radius = jelloW * 0.085f,
+                center = Offset(leftShoulderX - jelloW * 0.36f, leftShoulderY),
             )
         }
 
@@ -547,6 +554,30 @@ private fun DrawScope.drawJelloCharacter(
             size = Size(jelloW * 0.28f, jelloH * 0.11f),
             style = Stroke(width = 5.5f, cap = StrokeCap.Round),
         )
+
+        // 2. Right arm (front arm extending toward the window with gelatin hand)
+        val rightShoulderX = cx + jelloW * 0.38f + wobbleSkew * 0.4f
+        val rightShoulderY = bodyCenterY - jelloH * 0.06f
+        val rightArmSwing = -16f - sin(anim.wobblePhase) * 5f - anim.kickProgress * 26f +
+            (if (isAiming && anim.kickProgress == 0f) 14f * aimPower else 0f)
+        rotate(degrees = rightArmSwing, pivot = Offset(rightShoulderX, rightShoulderY)) {
+            drawRoundRect(
+                brush = Brush.horizontalGradient(
+                    colors = listOf(
+                        Color(0xFF86DF1B).copy(alpha = 0.92f),
+                        Color(0xFFB5FF4C).copy(alpha = 0.92f),
+                    )
+                ),
+                topLeft = Offset(rightShoulderX - jelloW * 0.04f, rightShoulderY - jelloH * 0.06f),
+                size = Size(jelloW * 0.38f, jelloH * 0.13f),
+                cornerRadius = CornerRadius(16f),
+            )
+            drawCircle(
+                color = Color(0xFFB5FF4C).copy(alpha = 0.95f),
+                radius = jelloW * 0.085f,
+                center = Offset(rightShoulderX + jelloW * 0.34f, rightShoulderY),
+            )
+        }
     }
 }
 
